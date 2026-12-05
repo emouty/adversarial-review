@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/emouty/adversarial-review/compare/v2.0.0...v2.0.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* let Claude invoke the run skill, gated by Skill() permission rules ([dbc4584](https://github.com/emouty/adversarial-review/commit/dbc4584388f3be12fd0e8b8c2fc701c884c3b061))
+* let Claude invoke the run skill, gated by Skill() permission rules ([ce9f39d](https://github.com/emouty/adversarial-review/commit/ce9f39d26e67065ac2c4feb681697ffabb2f4ab9))
+
 ## [2.0.0](https://github.com/emouty/adversarial-review/compare/v1.6.1...v2.0.0) (2026-09-08)
 
 ### Fork notes
